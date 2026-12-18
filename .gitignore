@@ -1,0 +1,38 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+appsettings.Local.json
+appsettings.*.Local.json
+appsettings.*.local.json
+
+# Node / Nuxt
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+.data/
+dist/
+.env
+.env.*
+!.env.example
+
+# IDE & Local Tooling
+.vscode/
+.idea/
+.agents/
+.claude/
+.cursor/
+.windsurf/
+.zcode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
